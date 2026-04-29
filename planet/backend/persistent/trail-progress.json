@@ -1,0 +1,12 @@
+{
+  "progress": [
+    {
+      "pilotId": "pilot-aurora",
+      "seenNodes": ["spektr-rg"],
+      "clearedDecks": [],
+      "starredNodes": [],
+      "pulseTotal": 40,
+      "lastTraceKey": "trace-spektr-rg"
+    }
+  ]
+}

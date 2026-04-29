@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Спектр-РГ</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="app-body">
+    <div class="device-stage">
+      <main class="phone-shell phone-shell--mission">
+        <div class="page-transition" aria-hidden="true"></div>
+
+        <section class="screen screen-mission">
+          <header class="mission-topbar">
+            <a class="mission-circle mission-circle--back" href="./planet-1.html" data-transition aria-label="Назад">
+              <span class="mission-arrow"></span>
+            </a>
+
+            <a class="mission-pill" href="#spectrum-specs">Характеристики</a>
+
+            <button class="mission-circle mission-circle--favorite" type="button" aria-label="В избранное">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 20.4 4.8 13.6a4.4 4.4 0 0 1 6.2-6.2l1 1 1-1a4.4 4.4 0 1 1 6.2 6.2z" />
+              </svg>
+            </button>
+          </header>
+
+          <section class="mission-hero">
+            <div class="mission-copy">
+              <img src="./svg/СПЕКТР-РГ.svg" alt="Спектр-РГ">
+              <p class="mission-description">
+                Российско-германская орбитальная обсерватория для изучения Вселенной в рентгеновском диапазоне.
+              </p>
+            </div>
+
+      
+          </section>
+       <div class="mission-visual">
+              <img src="./images/spectrum-rg.png" alt="Спектр-РГ" class="mission-visual-image" />
+            </div>
+          <section class="mission-planet-wrap" aria-label="Земля на фоне миссии">
+            <div class="planet-stage planet-stage--mission" id="mission-planet-stage">
+              <canvas class="planet-canvas" id="mission-planet-canvas"></canvas>
+              <span class="planet-marker planet-marker--orbit planet-marker--surface planet-marker--inactive mission-marker">
+                1
+              </span>
+              <div class="planet-fallback" id="mission-planet-fallback" hidden></div>
+            </div>
+          </section>
+
+  
+        </section>
+        
+                <div class="planet-wrapper">
+                  <img src="./svg/СПЕКТР-РГ-инфо.svg" alt="">
+          <a class="mission-cta" href="./timeline.html" data-transition>Посмотреть хронологию</a>
+          </div>
+        <nav class="bottom-nav" aria-label="Основная навигация">
+          
+          <a class="nav-item is-disabled" aria-label="Избранное" aria-disabled="true">
+            <img src="./svg/избранное.svg" alt="" />
+            <span>Избранное</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Сводки" aria-disabled="true">
+            <img src="./svg/сводки.svg" alt="" />
+            <span>Сводки</span>
+          </a>
+
+          <a class="nav-item is-active" href="./index.html" data-transition aria-label="Главная">
+            <img src="./svg/главная.svg" alt="" />
+            <span>Главная</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Планеты" aria-disabled="true">
+            <img src="./svg/планеты.svg" alt="" />
+            <span>Планеты</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Профиль" aria-disabled="true">
+            <img src="./svg/профиль.svg" alt="" />
+            <span>Профиль</span>
+          </a>
+        </nav>
+      </main>
+    </div>
+
+    <script type="module" src="./spectrum-rg.js"></script>
+  </body>
+</html>

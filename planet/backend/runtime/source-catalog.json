@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "key": "lavochkin-trace",
+      "name": "НПО Лавочкина",
+      "kind": "официальная публикация о миссии",
+      "url": "https://www.laspace.ru/ru/press/news/spektr-rg-vokrug-tochki-lagranzha-za-177-dney/",
+      "usedFor": "нормализация следа миссии СПЕКТР-РГ"
+    },
+    {
+      "key": "visible-earth",
+      "name": "NASA Visible Earth",
+      "kind": "визуальные данные и планетарные текстуры",
+      "url": "https://visibleearth.nasa.gov/",
+      "usedFor": "реалистичные текстуры Земли"
+    },
+    {
+      "key": "launch-library",
+      "name": "Launch Library 2",
+      "kind": "открытый каталог запусков и миссий",
+      "url": "https://thespacedevs.com/llapi",
+      "usedFor": "следующий этап развития динамических запусков"
+    }
+  ]
+}

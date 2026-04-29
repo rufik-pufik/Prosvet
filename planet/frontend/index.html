@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Исследуй космос</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="app-body">
+    <div class="device-stage">
+      <main class="phone-shell phone-shell--home">
+        <div class="page-transition" aria-hidden="true"></div>
+
+        <section class="screen screen-home">
+          <header class="hero hero--home">
+            <div class="hero-copy hero-copy--home">
+              <img src="./svg/ИССЛЕДУЙ КОСМОС.svg" alt="Исследуй космос" class="hero-title hero-title--home" />
+              <p class="hero-text">
+                От первого спутника Земли до современных орбитальных систем в реальном времени.
+              </p>
+              <p class="hero-text hero-text--secondary">
+                Стань свидетелем величайших открытий страны!
+              </p>
+            </div>
+
+            <div class="moon-stage moon-stage--home" id="home-moon-stage" role="img" aria-label="Луна">
+              <canvas class="planet-canvas moon-canvas" id="home-moon-canvas"></canvas>
+            </div>
+          </header>
+
+          <section class="planet-frame planet-frame--home" aria-label="Интерактивная 3D Земля">
+            <div class="planet-stage planet-stage--home" id="home-planet-stage">
+              <canvas class="planet-canvas" id="home-planet-canvas"></canvas>
+              <a
+                class="planet-marker planet-marker--home"
+                id="home-hotspot"
+                href="./planet-1.html"
+                data-transition
+                aria-label="Открыть экран космических аппаратов"
+              ></a>
+              <div class="planet-fallback" id="home-planet-fallback" hidden></div>
+            </div>
+          </section>
+        </section>
+
+        <nav class="bottom-nav" aria-label="Основная навигация">
+          <a class="nav-item is-disabled" aria-label="Избранное" aria-disabled="true">
+            <img src="./svg/избранное.svg" alt="" />
+            <span>Избранное</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Сводки" aria-disabled="true">
+            <img src="./svg/сводки.svg" alt="" />
+            <span>Сводки</span>
+          </a>
+
+          <a class="nav-item is-active" href="./index.html" data-transition aria-label="Главная">
+            <img src="./svg/главная.svg" alt="" />
+            <span>Главная</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Планеты" aria-disabled="true">
+            <img src="./svg/планеты.svg" alt="" />
+            <span>Планеты</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Профиль" aria-disabled="true">
+            <img src="./svg/профиль.svg" alt="" />
+            <span>Профиль</span>
+          </a>
+        </nav>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

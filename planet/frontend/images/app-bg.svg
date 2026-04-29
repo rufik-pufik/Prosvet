@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070b17" />
+      <stop offset="58%" stop-color="#050812" />
+      <stop offset="100%" stop-color="#02040a" />
+    </linearGradient>
+    <radialGradient id="hazeTop" cx="70%" cy="8%" r="48%">
+      <stop offset="0%" stop-color="#2f4f8a" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2f4f8a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hazeBottom" cx="22%" cy="100%" r="45%">
+      <stop offset="0%" stop-color="#223a65" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#223a65" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)" />
+  <rect width="1080" height="1920" fill="url(#hazeTop)" />
+  <rect width="1080" height="1920" fill="url(#hazeBottom)" />
+</svg>

@@ -1,0 +1,11 @@
+{
+  "pilots": [
+    {
+      "id": "pilot-aurora",
+      "name": "Арина",
+      "title": "Навигатор сигнала",
+      "joinedAt": "2026-04-25T10:00:00.000Z",
+      "activeVoyageId": "voyage-demo-1"
+    }
+  ]
+}

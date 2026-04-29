@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "slug": "spektr-rg",
+      "title": "СПЕКТР-РГ",
+      "callSign": "Контур L2",
+      "category": "рентгеновская обсерватория",
+      "summary": "Российско-германская миссия для обзора Вселенной в рентгеновском диапазоне.",
+      "orbitBand": "L2",
+      "status": "активная научная фаза",
+      "signalLevel": 92,
+      "knowledgeTags": ["рентген", "обзор неба", "L2", "астрофизика"],
+      "dossierPath": "./spectrum-rg.html",
+      "traceKey": "trace-spektr-rg",
+      "deckKey": "deck-l2-window",
+      "sceneKey": "earth-orbit-watch"
+    },
+    {
+      "slug": "arktika-m",
+      "title": "Арктика-М",
+      "callSign": "Полярный обзор",
+      "category": "метеорологическая система",
+      "summary": "Спутниковая система наблюдения Арктики и полярных регионов.",
+      "orbitBand": "высокоэллиптическая орбита",
+      "status": "наблюдение и мониторинг",
+      "signalLevel": 71,
+      "knowledgeTags": ["погода", "арктика", "наблюдение", "орбита"],
+      "dossierPath": "./vault.html?focus=arktika-m",
+      "traceKey": "trace-arktika-m",
+      "deckKey": "deck-polar-watch",
+      "sceneKey": "earth-polar-scan"
+    },
+    {
+      "slug": "luna-25",
+      "title": "Луна-25",
+      "callSign": "Южный рубеж",
+      "category": "автоматическая лунная станция",
+      "summary": "Миссия к южнополярной области Луны и возвращение к лунным посадочным сценариям.",
+      "orbitBand": "лунная траектория",
+      "status": "исторический разбор",
+      "signalLevel": 64,
+      "knowledgeTags": ["Луна", "посадка", "навигация", "история"],
+      "dossierPath": "./vault.html?focus=luna-25",
+      "traceKey": "trace-luna-25",
+      "deckKey": "deck-lunar-approach",
+      "sceneKey": "moon-descent-line"
+    }
+  ]
+}

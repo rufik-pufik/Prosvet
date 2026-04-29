@@ -1,0 +1,111 @@
+{
+  "mission": {
+    "id": "spektr-rg",
+    "name": "СПЕКТР-РГ",
+    "year": "2019-н.в.",
+    "sourceName": "Внешние новостные ленты",
+    "sourceUrl": "http://www.iki.rssi.ru/events.htm",
+    "fetchMode": "static-fallback",
+    "summary": "Статический снимок хронологии для публикации на GitHub Pages."
+  },
+  "tabs": [
+    { "id": "mission", "label": "Миссия", "active": true },
+    { "id": "people", "label": "Люди", "active": false },
+    { "id": "science", "label": "Наука", "active": false },
+    { "id": "creation", "label": "Создание", "active": false }
+  ],
+  "sources": [
+    { "name": "ИКИ РАН", "url": "http://www.iki.rssi.ru/events/events_19.htm" },
+    { "name": "ИКИ РАН", "url": "http://srg.iki.rssi.ru/?p=1014&lang=ru" },
+    { "name": "ИКИ РАН", "url": "http://press.cosmos.ru/spektr-rg-vokrug-tochki-lagranzha-za-177-dney" },
+    { "name": "ИКИ РАН", "url": "http://press.cosmos.ru/spektr-rg-novogodnie-otkrytki-iz-tochki-lagranzha-l2" },
+    { "name": "ИКИ РАН", "url": "http://press.cosmos.ru/teleskop-art-xc-observatorii-srg-osmotrel-vse-nebo" },
+    { "name": "Российская академия наук", "url": "https://new.ras.ru/press-center/observatoriya-spektr-rg-zavershila-klyuchevuyu-programmu-nablyudeniy/" }
+  ],
+  "events": [
+    {
+      "id": "launch",
+      "dateIso": "2019-07-13",
+      "day": "13",
+      "month": "июля",
+      "year": "2019",
+      "title": "Запуск «Спектр-РГ»",
+      "location": "Байконур, Казахстан",
+      "description": "Старт РН «Протон-М» с КА «Спектр-РГ».",
+      "sourceName": "ИКИ РАН",
+      "sourceUrl": "http://www.iki.rssi.ru/events/events_19.htm"
+    },
+    {
+      "id": "first-light",
+      "dateIso": "2019-07-30",
+      "day": "30",
+      "month": "июля",
+      "year": "2019",
+      "title": "Первый свет ART-XC",
+      "location": "Околоземное пространство",
+      "description": "30 июля 2019 года получен «первый свет» — первое рентгеновское изображение российского телескопа ART-XC на борту обсерватории.",
+      "sourceName": "ИКИ РАН",
+      "sourceUrl": "http://srg.iki.rssi.ru/?p=1014&lang=ru"
+    },
+    {
+      "id": "l2-orbit",
+      "dateIso": "2019-10-22",
+      "day": "22",
+      "month": "октября",
+      "year": "2019",
+      "title": "Выход на рабочую орбиту",
+      "location": "Точка Лагранжа L2",
+      "description": "После коррекции траектории аппарат вышел на рабочую орбиту вокруг точки L2.",
+      "sourceName": "ИКИ РАН",
+      "sourceUrl": "http://press.cosmos.ru/spektr-rg-vokrug-tochki-lagranzha-za-177-dney"
+    },
+    {
+      "id": "sky-survey",
+      "dateIso": "2019-12-08",
+      "day": "8",
+      "month": "декабря",
+      "year": "2019",
+      "title": "Старт обзора всего неба",
+      "location": "Рентгеновский обзор неба",
+      "description": "Обсерватория «Спектр-РГ» начала обзор всего неба в режиме сканирования.",
+      "sourceName": "ИКИ РАН",
+      "sourceUrl": "http://press.cosmos.ru/spektr-rg-novogodnie-otkrytki-iz-tochki-lagranzha-l2"
+    },
+    {
+      "id": "l2-loop",
+      "dateIso": "2020-04-16",
+      "day": "16",
+      "month": "апреля",
+      "year": "2020",
+      "title": "Облёт точки Лагранжа",
+      "location": "Орбита вокруг L2",
+      "description": "Обсерватория стала первым отечественным аппаратом, который облетел точку Лагранжа L2.",
+      "sourceName": "ИКИ РАН",
+      "sourceUrl": "http://press.cosmos.ru/spektr-rg-vokrug-tochki-lagranzha-za-177-dney"
+    },
+    {
+      "id": "full-sky",
+      "dateIso": "2020-06-10",
+      "day": "10",
+      "month": "июня",
+      "year": "2020",
+      "title": "Первый обзор всего неба",
+      "location": "Орбита вокруг L2",
+      "description": "Телескоп ART-XC завершил свой первый обзор всего неба.",
+      "sourceName": "ИКИ РАН",
+      "sourceUrl": "http://press.cosmos.ru/teleskop-art-xc-observatorii-srg-osmotrel-vse-nebo"
+    },
+    {
+      "id": "science-program",
+      "dateIso": "2025-12-28",
+      "day": "28",
+      "month": "декабря",
+      "year": "2025",
+      "title": "Ключевая программа завершена",
+      "location": "Научная программа",
+      "description": "После восьми полных сканов неба основная программа наблюдений была завершена.",
+      "sourceName": "Российская академия наук",
+      "sourceUrl": "https://new.ras.ru/press-center/observatoriya-spektr-rg-zavershila-klyuchevuyu-programmu-nablyudeniy/"
+    }
+  ]
+}

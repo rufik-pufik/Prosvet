@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Хронология Спектр-РГ</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="app-body">
+    <div class="device-stage">
+      <main class="phone-shell phone-shell--timeline">
+        <div class="page-transition" aria-hidden="true"></div>
+
+        <section class="screen screen-timeline">
+          <header class="timeline-header">
+            <a class="mission-circle mission-circle--back" href="./spectrum-rg.html" data-transition aria-label="Назад">
+              <span class="mission-arrow"></span>
+            </a>
+          </header>
+
+          <section class="timeline-hero">
+            <div class="timeline-copy">
+              <img src="./svg/СПЕКТР-РГ.svg" alt="Спектр-РГ" />
+              <p class="timeline-year" id="timeline-year">2019-н.в.</p>
+            </div>
+
+            <div class="timeline-visual">
+              <img src="./images/spectrum-rg.png" alt="Спектр-РГ" class="timeline-visual-image" />
+            </div>
+          </section>
+
+          <section class="timeline-tabs" id="timeline-tabs" aria-label="Разделы миссии">
+            <button class="timeline-tab is-active" type="button">Миссия</button>
+            <button class="timeline-tab" type="button" disabled>Люди</button>
+            <button class="timeline-tab" type="button" disabled>Наука</button>
+            <button class="timeline-tab" type="button" disabled>Создание</button>
+          </section>
+
+          <section class="timeline-source" id="timeline-source">
+            <span class="timeline-source-label">Источники</span>
+            <div class="timeline-source-links" id="timeline-source-links">
+              <span class="timeline-source-fallback">Загружаем публикации через backend…</span>
+            </div>
+          </section>
+
+          <section class="timeline-feed" aria-label="Хронология миссии">
+            <div class="timeline-list" id="timeline-list">
+              <article class="timeline-item is-loading">
+                <div class="timeline-date">
+                  <strong>Загрузка</strong>
+                  <span>источников</span>
+                </div>
+                <div class="timeline-card">
+                  <p class="timeline-card-location">Внешние публикации</p>
+                  <h2 class="timeline-card-title">Собираем сокращённую ленту событий</h2>
+                  <p class="timeline-card-description">
+                    Бэкенд получает статьи, сокращает их до карточного формата и отдаёт уже готовый таймлайн.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <nav class="bottom-nav" aria-label="Основная навигация">
+          <a class="nav-item is-disabled" aria-label="Избранное" aria-disabled="true">
+            <img src="./svg/избранное.svg" alt="" />
+            <span>Избранное</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Сводки" aria-disabled="true">
+            <img src="./svg/сводки.svg" alt="" />
+            <span>Сводки</span>
+          </a>
+
+          <a class="nav-item is-active" href="./index.html" data-transition aria-label="Главная">
+            <img src="./svg/главная.svg" alt="" />
+            <span>Главная</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Планеты" aria-disabled="true">
+            <img src="./svg/планеты.svg" alt="" />
+            <span>Планеты</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Профиль" aria-disabled="true">
+            <img src="./svg/профиль.svg" alt="" />
+            <span>Профиль</span>
+          </a>
+        </nav>
+      </main>
+    </div>
+
+    <script type="module" src="./timeline.js"></script>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Космические аппараты</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="app-body">
+    <div class="device-stage">
+      <main class="phone-shell phone-shell--apparatus">
+        <div class="page-transition" aria-hidden="true"></div>
+
+        <section class="screen screen-apparatus">
+          <header class="hero hero--apparatus">
+            <div class="hero-copy hero-copy--apparatus">
+              <img src="./svg/космические аппараты.svg" alt="Космические аппараты" class="hero-title hero-title--apparatus" />
+            </div>
+
+            <div class="moon-stage moon-stage--apparatus" id="apparatus-moon-stage" role="img" aria-label="Луна">
+              <canvas class="planet-canvas moon-canvas" id="apparatus-moon-canvas"></canvas>
+            </div>
+          </header>
+
+          <section class="planet-frame planet-frame--apparatus" aria-label="3D Земля с точками интереса">
+            <div class="planet-stage planet-stage--apparatus" id="apparatus-planet-stage">
+              <canvas class="planet-canvas" id="apparatus-planet-canvas"></canvas>
+
+              <a
+                class="planet-marker planet-marker--orbit marker-pos-1"
+                href="./spectrum-rg.html"
+                data-transition
+                aria-label="Открыть страницу Спектр-РГ"
+              >
+                <svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.43806 2.7998L-0.00194531 2.7998L-0.00194531 -0.00019598L10.6381 -0.000195977L10.6381 6.9998L16.3501 6.9998L16.3501 9.7998L-0.00194532 9.7998L-0.00194531 6.9998L6.43806 6.9998L6.43806 2.7998Z" fill="white"/>
+</svg>
+
+              </a>
+              <span class="planet-marker planet-marker--orbit planet-marker--inactive marker-pos-2"><svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.00195312 6.6498C0.00195312 6.2578 0.0626198 5.87514 0.183953 5.5018C0.305286 5.11914 0.487286 4.78314 0.729953 4.4938C0.981953 4.19514 1.29462 3.95714 1.66795 3.7798C2.04129 3.59314 2.47529 3.4998 2.96995 3.4998L12.49 3.4998C12.6206 3.4998 12.7186 3.46247 12.784 3.3878C12.8493 3.31314 12.882 3.2338 12.882 3.1498C12.882 3.0658 12.8493 2.98647 12.784 2.9118C12.7186 2.83714 12.6206 2.7998 12.49 2.7998L0.561953 2.7998L0.561953 -0.00019598L13.722 -0.000195976C14.3846 -0.000195976 14.9353 0.158471 15.374 0.475805C15.8126 0.783805 16.1393 1.17114 16.354 1.6378C16.578 2.10447 16.69 2.60847 16.69 3.1498C16.69 3.69114 16.578 4.19514 16.354 4.6618C16.1393 5.12847 15.8126 5.52047 15.374 5.8378C14.9353 6.1458 14.3846 6.2998 13.722 6.2998L4.20195 6.2998C4.07129 6.2998 3.97329 6.33714 3.90795 6.4118C3.84262 6.47714 3.80995 6.55647 3.80995 6.6498L3.80995 6.9998L16.662 6.9998L16.662 9.7998L0.00195312 9.7998L0.00195312 6.6498Z" fill="white"/>
+</svg>
+</span>
+              <span class="planet-marker planet-marker--orbit planet-marker--inactive marker-pos-3"><svg width="16" height="10" viewBox="0 0 16 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M-2.2207e-09 6.9998L11.578 6.9998C11.7087 6.9998 11.8067 6.96247 11.872 6.8878C11.9373 6.81314 11.97 6.7338 11.97 6.6498C11.97 6.5658 11.9373 6.48647 11.872 6.4118C11.8067 6.33714 11.7087 6.2998 11.578 6.2998L2.66 6.3558L2.66 3.4998L11.228 3.4998C11.3587 3.4998 11.4567 3.46247 11.522 3.3878C11.5873 3.31314 11.62 3.2338 11.62 3.1498C11.62 3.0658 11.5873 2.98647 11.522 2.9118C11.4567 2.83714 11.3587 2.7998 11.228 2.7998L0.7 2.7998L0.7 -0.00019598L12.866 -0.000195977C13.3233 -0.000195976 13.7107 0.0978042 14.028 0.293804C14.3547 0.489804 14.6113 0.741804 14.798 1.0498C14.9847 1.34847 15.1013 1.68447 15.148 2.0578C15.1947 2.4218 15.176 2.78114 15.092 3.1358C15.008 3.48114 14.854 3.79847 14.63 4.0878C14.4153 4.37714 14.1307 4.5918 13.776 4.7318L13.776 4.9698C14.2053 5.07247 14.5553 5.2638 14.826 5.5438C15.106 5.8238 15.3067 6.14114 15.428 6.4958C15.5493 6.85047 15.596 7.2238 15.568 7.6158C15.54 8.0078 15.4327 8.36714 15.246 8.6938C15.0687 9.01114 14.8167 9.27714 14.49 9.4918C14.1633 9.69714 13.762 9.7998 13.286 9.7998L-2.97898e-09 9.7998L-2.2207e-09 6.9998Z" fill="white"/>
+</svg>
+</span>
+              <span class="planet-marker planet-marker--orbit planet-marker--inactive marker-pos-4"><svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.96995 6.2998C2.47529 6.2998 2.04129 6.21114 1.66795 6.0338C1.29462 5.84714 0.981953 5.60914 0.729953 5.3198C0.487286 5.02114 0.305286 4.68514 0.183953 4.3118C0.0626198 3.92914 0.00195312 3.5418 0.00195312 3.1498L0.00195312 -0.00019598L4.20195 -0.000195979L4.20195 3.4998L13.162 3.4998L13.162 -0.000195976L17.362 -0.000195975L17.362 9.7998L13.162 9.7998L13.162 6.2998L2.96995 6.2998Z" fill="white"/>
+</svg>
+</span>
+              <span class="planet-marker planet-marker--orbit planet-marker--inactive marker-pos-5"><svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.00195312 6.9998L12.49 6.9998C12.6206 6.9998 12.7186 6.96247 12.784 6.8878C12.8493 6.81314 12.882 6.7338 12.882 6.6498C12.882 6.5658 12.8493 6.48647 12.784 6.4118C12.7186 6.33714 12.6206 6.2998 12.49 6.2998L0.00195312 6.2998L0.00195312 -0.00019598L15.962 -0.000195976L15.962 2.7998L2.80195 2.7998L2.80195 3.4998L13.722 3.4998C14.3846 3.4998 14.9353 3.65847 15.374 3.9758C15.8126 4.2838 16.1393 4.67114 16.354 5.1378C16.578 5.60447 16.69 6.10847 16.69 6.6498C16.69 7.19114 16.578 7.69514 16.354 8.1618C16.1393 8.62847 15.8126 9.02047 15.374 9.3378C14.9353 9.6458 14.3846 9.7998 13.722 9.7998L0.00195312 9.7998L0.00195312 6.9998Z" fill="white"/>
+</svg>
+</span>
+
+              <div class="planet-fallback" id="apparatus-planet-fallback" hidden></div>
+            </div>
+          </section>
+        </section>
+
+        <nav class="bottom-nav" aria-label="Основная навигация">
+          <a class="nav-item is-disabled" aria-label="Избранное" aria-disabled="true">
+            <img src="./svg/избранное.svg" alt="" />
+            <span>Избранное</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Сводки" aria-disabled="true">
+            <img src="./svg/сводки.svg" alt="" />
+            <span>Сводки</span>
+          </a>
+
+          <a class="nav-item is-active" href="./index.html" data-transition aria-label="Главная">
+            <img src="./svg/главная.svg" alt="" />
+            <span>Главная</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Планеты" aria-disabled="true">
+            <img src="./svg/планеты.svg" alt="" />
+            <span>Планеты</span>
+          </a>
+
+          <a class="nav-item is-disabled" aria-label="Профиль" aria-disabled="true">
+            <img src="./svg/профиль.svg" alt="" />
+            <span>Профиль</span>
+          </a>
+        </nav>
+      </main>
+    </div>
+
+    <script type="module" src="./detail.js"></script>
+  </body>
+</html>
