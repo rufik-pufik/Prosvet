@@ -1,15 +1,21 @@
 {
-  "name": "mobile-only-site",
+  "name": "atlas-sfera-gh-pages",
   "version": "1.0.0",
   "private": true,
-  "description": "Mobile-only HTML/CSS/JS project with frontend and backend folders.",
+  "description": "Full-stack space exploration site now optimized for GitHub Pages. Frontend-only, no backend required.",
   "scripts": {
-    "setup": "npm install",
-    "start": "node backend/server.js",
-    "dev": "node backend/server.js",
-    "boot": "npm install && node backend/server.js"
+    "dev": "cd frontend && python -m http.server 8000",
+    "start": "cd frontend && python -m http.server 8000"
   },
   "dependencies": {
     "three": "^0.184.0"
-  }
+  },
+  "devDependencies": {},
+  "keywords": [
+    "github-pages",
+    "three.js",
+    "space",
+    "russian",
+    "static-site"
+  ]
 }

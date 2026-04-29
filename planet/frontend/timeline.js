@@ -117,6 +117,13 @@ function renderEvents(events) {
             <p class="timeline-card-location">${escapeHtml(event.location)}</p>
             <h2 class="timeline-card-title">${escapeHtml(event.title)}</h2>
             <p class="timeline-card-description">${escapeHtml(event.description)}</p>
+            ${
+              event.sourceUrl
+                ? `<a class="timeline-source-link" href="${escapeHtml(
+                    event.sourceUrl
+                  )}" target="_blank" rel="noreferrer">Открыть статью</a>`
+                : ""
+            }
           </div>
         </article>
       `

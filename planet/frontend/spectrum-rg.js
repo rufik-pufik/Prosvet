@@ -1,3 +1,4 @@
+import "./three-loader.js";
 import { mountPlanetScene } from "./planet-scene.js";
 import { mountSpacecraftVisual } from "./spacecraft-visual.js";
 import { enhanceTransitionLinks, runPageEnterTransition } from "./transition.js";
@@ -8,6 +9,7 @@ mountPlanetScene({
   stage: document.getElementById("mission-planet-stage"),
   fallback: document.getElementById("mission-planet-fallback"),
   config: {
+    bodyType: "earth",
     cameraFov: 36,
     cameraPosition: [0, 0.08, 14.8],
     earthRadius: 3.38,

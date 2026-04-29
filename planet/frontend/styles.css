@@ -50,7 +50,7 @@ body {
 }
 
 .screen-home, .phone-shell::before{
-background: url(./images/bg.jpg);
+background: url("./images/app-bg.svg");
     background-size: 125%;
     background-repeat: no-repeat;
 }
@@ -219,7 +219,7 @@ body::after {
 .moon-orb {
   background:
     linear-gradient(110deg, rgba(255, 255, 255, 0.05), transparent 42%),
-    url("./assets/textures/moon.jpg") center / cover no-repeat;
+    radial-gradient(circle at 35% 30%, #cfd5df 0%, #9aa3b2 45%, #6a7482 100%);
 }
 
 .moon-orb::after,
@@ -1186,7 +1186,7 @@ canvas#apparatus-planet-canvas {
   background: rgba(19, 21, 28, 0.84);
   color: rgba(255, 255, 255, 0.92);
   font: inherit;
-  font-size: 0.7rem;
+  font-size: 10px;
   box-shadow: 0 10px 16px rgba(0, 0, 0, 0.24);
 }
 
@@ -1423,7 +1423,7 @@ canvas#apparatus-planet-canvas {
   border: 1px dashed rgba(255, 255, 255, 0.16);
   background:
     radial-gradient(circle at 36% 24%, rgba(255, 255, 255, 0.05), transparent 22%),
-    url("./assets/textures/moon.jpg") center / cover no-repeat;
+    radial-gradient(circle at 35% 30%, #cfd5df 0%, #9aa3b2 45%, #6a7482 100%);
   text-align: center;
   font-family: var(--font-display);
   font-weight: 700;

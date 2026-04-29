@@ -1,3 +1,4 @@
+import "./three-loader.js";
 import { mountPlanetScene } from "./planet-scene.js";
 import { enhanceTransitionLinks, runPageEnterTransition } from "./transition.js";
 
